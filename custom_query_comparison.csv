@@ -1,0 +1,2 @@
+question,gemini_status,gemini_mutations,gemini_samples,gemini_latency,fsm_status,fsm_mutations,fsm_samples,fsm_latency
+Show missense mutations on chromosome 7,ok,129,33,1.826,ok,129,33,0.0049

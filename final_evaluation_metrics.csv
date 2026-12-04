@@ -1,0 +1,8 @@
+Metric,Value
+Gemini task success rate (%),100.0
+Gemini execution error rate (%),0.0
+FSM task success rate (%),100.0
+Gemini-FSM mutation agreement (%),100.0
+Gemini-FSM sample agreement (%),100.0
+Gemini average latency (seconds),1.665
+FSM average latency (seconds),0.004
